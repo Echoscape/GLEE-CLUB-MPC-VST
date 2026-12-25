@@ -1,0 +1,76 @@
+{
+  "kit": { "theme": "amber", "accent": "ffd2453a" },
+  "knobImage": "knob_face.png",
+  "knobFrames": 64,
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "STAGE",
+      "background": "bg_stage.png",
+      "art": [
+        { "image": "note_in.png",   "x": 182, "y": 380, "w": 136, "h": 154, "param": "Note In", "frames": 13 },
+        { "image": "note_harm.png", "x": 388, "y": 380, "w": 136, "h": 154, "param": "Harmony Note", "frames": 13 },
+        { "image": "singers.png",   "x": 612, "y": 372, "w": 322, "h": 168, "param": "Singing", "frames": 7 }
+      ],
+      "controls": [
+        { "param": "Key",      "widget": "knob", "overlay": "menu" },
+        { "param": "Scale",    "widget": "knob", "overlay": "menu" },
+        { "param": "Interval", "widget": "knob", "overlay": "menu" },
+        { "param": "Style",    "widget": "knob", "overlay": "menu" },
+        { "param": "Blend",    "widget": "knob" },
+        { "param": "Singers",  "widget": "knob" },
+        { "param": "Space",    "widget": "knob" },
+        { "param": "Mix",      "widget": "knob" },
+        "empty", "empty", "empty",
+        { "param": "Hold",     "widget": "switch" },
+        "empty", "empty", "empty",
+        { "param": "Vowel",    "widget": "knob" }
+      ]
+    },
+    {
+      "name": "HARMONY",
+      "background": "bg_harmony.png",
+      "controls": [
+        { "param": "Key",        "widget": "knob", "overlay": "menu" },
+        { "param": "Scale",      "widget": "knob", "overlay": "menu" },
+        { "param": "Interval",   "widget": "knob", "overlay": "menu" },
+        { "param": "Chords",     "widget": "switch" },
+        { "param": "Glide",      "widget": "knob" },
+        { "param": "Tracking",   "widget": "knob" },
+        { "param": "Harm Pan",   "widget": "knob", "polarity": "bipolar" },
+        { "param": "Harm Level", "widget": "fader" }
+      ]
+    },
+    {
+      "name": "CHOIR",
+      "background": "bg_choir.png",
+      "controls": [
+        { "param": "Style",       "widget": "knob", "overlay": "menu" },
+        { "param": "Singers",     "widget": "knob" },
+        { "param": "Width",       "widget": "knob" },
+        { "param": "Depth",       "widget": "knob" },
+        { "param": "Detune",      "widget": "knob" },
+        { "param": "Drift",       "widget": "knob" },
+        { "param": "Vibrato",     "widget": "knob" },
+        { "param": "Choir Level", "widget": "fader" }
+      ]
+    },
+    {
+      "name": "SOUND",
+      "background": "bg_sound.png",
+      "controls": [
+        { "param": "Vowel",     "widget": "knob" },
+        { "param": "Formant",   "widget": "knob" },
+        { "param": "Breath",    "widget": "knob" },
+        { "param": "Hold",      "widget": "switch" },
+        { "param": "Space",     "widget": "knob" },
+        { "param": "Shimmer",   "widget": "knob" },
+        { "param": "Blend",     "widget": "knob" },
+        { "param": "Mix",       "widget": "fader" },
+        { "param": "Dry Level", "widget": "fader" },
+        { "param": "Output",    "widget": "fader" }
+      ]
+    }
+  ],
+  "style": { "background": "ff1f1d1c", "accent": "ffd2453a", "text": "fff0e2be", "muted": "ffc9b68c" }
+}
