@@ -1,0 +1,47 @@
+{
+  "name": "Glee Club",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EGlc",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Glee Club",
+  "knobs": [
+    {
+      "parameter": 4,
+      "label": "Blend"
+    },
+    {
+      "parameter": 3,
+      "label": "Interval"
+    },
+    {
+      "parameter": 0,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 1,
+      "label": "Key"
+    },
+    {
+      "parameter": 5,
+      "label": "Style"
+    },
+    {
+      "parameter": 16,
+      "label": "Space"
+    }
+  ],
+  "file32": "VST/glee-club-arm32.so",
+  "file64": "VST/glee-club-arm64.so",
+  "description": "Glee Club: an in-key harmonizer for guitar, vocals and leads that grows into a choir. One harmony voice follows every note, bend and vibrato (Key / Scale / Interval); Blend fades in up to six choir singers with their own voicing, detune, timing and stage position, vowel formants, breath, Hold pad, shimmer and space. Light enough for every standalone MPC.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}
